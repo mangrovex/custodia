@@ -4,6 +4,7 @@ La rama de distribución contiene los diecinueve addons con sus identificadores 
 
 | Ficha | Addon | Alcance |
 |---|---|---|
+| Custodia Essentials | `cst_core` | Ficha gratuita preparada en Sprint 17 para establecimientos, procesos y responsables. Véase `SPRINT17.md`. |
 | Custodia Core Suite | `cst_suite` | Instala el núcleo horizontal. La vertical queda disponible para instalarse por separado. |
 | Custodia Freight | `cst_freight_forwarder` | Instala la vertical y requiere Core Suite. |
 

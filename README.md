@@ -1,6 +1,6 @@
 # Custodia para Odoo 19
 
-Custodia es un conjunto modular para gobernanza, cumplimiento, riesgos y seguridad de mangrovex. La distribución acumulativa 19.0.1.15.0 contiene diecinueve addons. Las dos entradas de instalación son Custodia Core Suite y Custodia Freight. Consultar `ODOO_APPS.md` para instalación, validación y datos comerciales.
+Custodia es un conjunto modular para gobernanza, cumplimiento, riesgos y seguridad de mangrovex. La entrega del Sprint 17 contiene diecinueve addons y tres entradas de instalación: Custodia Essentials, Custodia Core Suite y Custodia Freight. Consultar `SPRINT17.md` para instalar Essentials y ampliar a Core Suite en la misma base.
 
 El núcleo es genérico y los catálogos y políticas se configuran por compañía. La vertical de agentes de carga, `cst_freight_forwarder`, se instala de forma opcional y utiliza los servicios del núcleo.
 

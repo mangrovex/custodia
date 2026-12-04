@@ -1,1 +1,17 @@
-{'name': 'Custodia Core', 'version': '19.0.1.12.0', 'author': 'mangrovex', 'license': 'LGPL-3', 'depends': ['base', 'mail'], 'data': ['security/groups.xml', 'security/ir.model.access.csv', 'security/rules.xml', 'views/core.xml'], 'installable': True, 'application': False, 'category': 'Hidden'}
+{
+    'name': 'Custodia Essentials',
+    'version': '19.0.1.17.0',
+    'author': 'mangrovex',
+    'website': 'https://mangrovex.github.io/',
+    'license': 'LGPL-3',
+    'price': 0.0,
+    'currency': 'USD',
+    'category': 'Operations',
+    'summary': 'Map your facilities, business processes and responsibilities',
+    'depends': ['base', 'mail'],
+    'data': ['security/groups.xml', 'security/ir.model.access.csv', 'security/rules.xml', 'views/core.xml'],
+    'images': ['static/description/cover.png'],
+    'installable': True,
+    'application': True,
+    'auto_install': False,
+}
