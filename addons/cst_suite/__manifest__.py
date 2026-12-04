@@ -1,8 +1,10 @@
 {
     'name': 'Custodia Core Suite',
-    'version': '19.0.1.13.0',
-    'author': 'Manexware S.A.',
+    'version': '19.0.1.14.0',
+    'author': 'mangrovex',
     'license': 'GPL-3',
+    'price': 199.0,
+    'currency': 'USD',
     'category': 'Operations',
     'summary': 'Governance, risk, compliance and security workflows',
     'depends': ['cst_document', 'cst_governance', 'cst_management', 'cst_training'],

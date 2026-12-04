@@ -1,4 +1,4 @@
-# Custodia 19.0.1.13.0 para Odoo Apps
+# Custodia 19.0.1.14.0 para Odoo Apps
 
 El paquete conserva los dieciocho addons anteriores y añade un instalador del núcleo. Los módulos funcionales mantienen sus identificadores técnicos. Sus manifests se alinearon a la versión de entrega. El repositorio debe contener todos los módulos de la carpeta `addons` para que el escáner de la tienda resuelva las dependencias.
 
@@ -15,24 +15,24 @@ Agregar la carpeta `addons` al `addons_path` del servidor. En una base nueva, in
 
 ## Validación de la entrega
 
-Se utilizó Odoo Community 19.0-20261203 y PostgreSQL 17.12 en contenedores aislados. La instalación nueva del Sprint 13 desde Custodia Freight instaló los 19 addons y pasó 34 pruebas, con 0 fallos y 0 errores. El Sprint 12 verificó además la instalación del núcleo por separado y la incorporación de Freight a esa misma base. Enterprise, la migración de bases de clientes y el escáner de la tienda quedan fuera de esta validación.
+Se utilizó Odoo Community 19.0-20261203 y PostgreSQL 17.12 en contenedores aislados. La instalación nueva del Sprint 14 desde Custodia Freight instaló los 19 addons y pasó 34 pruebas, con 0 fallos y 0 errores. El Sprint 12 verificó además la instalación del núcleo por separado y la incorporación de Freight a esa misma base. Enterprise, la migración de bases de clientes y el escáner de la tienda quedan fuera de esta validación.
 
-## Propuesta de lanzamiento
+## Configuración comercial de mangrovex
 
-| Ficha | Precio propuesto |
+| Ficha | Precio aprobado |
 |---|---:|
 | Custodia Core Suite | USD 199, pago único |
 | Custodia Freight | USD 99 adicionales, pago único |
 | Ambos para un comprador nuevo | USD 298 de precio acumulado antes de impuestos, si la tienda aplica la suma de la dependencia |
 
-Se propone USD como moneda de lanzamiento. Para soporte, habilitar un buzón dedicado como `support@manexware.com` y verificar que reciba y asigne solicitudes antes de publicarlo. Objetivo interno propuesto: primera respuesta en dos días hábiles, en español o inglés. Cubrir instalación, configuración básica y errores reproducibles de la versión adquirida. Cotizar por separado migraciones, personalizaciones, integraciones y capacitación.
+La moneda es USD. El dominio de soporte anuncia un servidor de correo. La recepción en el buzón dedicado sigue pendiente de confirmación. El campo de soporte debe añadirse cuando el operador confirme que el buzón recibe y asigna solicitudes. El objetivo interno propuesto es responder en dos días hábiles, en español o inglés.
 
-Esta propuesta requiere aprobación antes de configurar la venta. Los manifests conservan sus licencias y no activan precio, moneda ni un correo de soporte sin verificar.
+Los manifiestos conservan sus licencias, incluyen los precios aprobados y declaran `mangrovex` como autor editorial.
 
 ## Preparación de la venta
 
-1. El código inicial se prepara en `develop`. Al aprobar la publicación, crear una rama de distribución `19.0` que Odoo Apps pueda leer y registrar el repositorio desde la cuenta vendedora.
-2. Aprobar el precio, la moneda y el correo de soporte antes de registrar las fichas como productos de pago. La tienda trata como gratuita una ficha sin precio. El precio total de Freight puede agregar el precio de Core Suite como dependencia.
+1. Registrar `ssh://git@github.com/mangrovex/custodia#19.0` desde la cuenta vendedora de mangrovex. Un registro permite escanear ambas fichas. Verificar que la identidad del editor coincida con mangrovex antes de publicar.
+2. Confirmar el buzón de soporte. El precio total de Freight puede agregar el precio de Core Suite como dependencia.
 3. Revisar las capturas incluidas de riesgo y del expediente de agente de carga junto con sus descripciones.
 4. Revisar las fichas con el escáner de Odoo Apps y verificar el resultado antes de activarlas. El ZIP es el entregable local. El registro de un repositorio y la publicación se realizan desde una cuenta vendedora.
 

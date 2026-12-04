@@ -1,1 +1,1 @@
-{'name': 'Custodia Risk', 'version': '19.0.1.12.0', 'license': 'GPL-3', 'depends': ["cst_evidence","cst_governance"], 'data': ['security.xml', 'ir.model.access.csv', 'views.xml'], 'installable': True, 'application': False, 'category': 'Hidden', 'author': 'Manexware S.A.'}
+{'name': 'Custodia Risk', 'version': '19.0.1.12.0', 'license': 'GPL-3', 'depends': ["cst_evidence","cst_governance"], 'data': ['security.xml', 'ir.model.access.csv', 'views.xml'], 'installable': True, 'application': False, 'category': 'Hidden', 'author': 'mangrovex'}

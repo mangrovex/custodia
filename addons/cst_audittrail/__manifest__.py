@@ -1,1 +1,1 @@
-{'name': 'Custodia Audit Trail', 'version': '19.0.1.12.0', 'author': 'Manexware S.A.', 'license': 'LGPL-3', 'depends': ['cst_core'], 'data': ['security/ir.model.access.csv', 'security/rules.xml', 'views/audit.xml'], 'installable': True, 'application': False, 'category': 'Hidden'}
+{'name': 'Custodia Audit Trail', 'version': '19.0.1.12.0', 'author': 'mangrovex', 'license': 'LGPL-3', 'depends': ['cst_core'], 'data': ['security/ir.model.access.csv', 'security/rules.xml', 'views/audit.xml'], 'installable': True, 'application': False, 'category': 'Hidden'}

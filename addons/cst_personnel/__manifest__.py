@@ -1,1 +1,1 @@
-{'name': 'Custodia Personnel', 'version': '19.0.1.12.0', 'license': 'GPL-3', 'depends': ["hr","cst_evidence"], 'data': ['security.xml', 'ir.model.access.csv', 'views.xml'], 'installable': True, 'application': False, 'category': 'Hidden', 'author': 'Manexware S.A.'}
+{'name': 'Custodia Personnel', 'version': '19.0.1.12.0', 'license': 'GPL-3', 'depends': ["hr","cst_evidence"], 'data': ['security.xml', 'ir.model.access.csv', 'views.xml'], 'installable': True, 'application': False, 'category': 'Hidden', 'author': 'mangrovex'}
