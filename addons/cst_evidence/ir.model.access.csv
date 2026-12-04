@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_evidence,cst.evidence,model_cst_evidence,cst_core.group_cst_user,1,1,1,0
+access_cst_evidence_version,cst.evidence.version,model_cst_evidence_version,cst_core.group_cst_user,1,1,1,0
+access_evidence_category,cst.evidence.category,model_cst_evidence_category,cst_core.group_cst_user,1,0,0,0
+access_evidence_category_admin,cst.evidence.category admin,model_cst_evidence_category,cst_core.group_cst_admin,1,1,1,0
+access_evidence_link,cst.evidence.link,model_cst_evidence_link,cst_core.group_cst_user,1,0,1,0

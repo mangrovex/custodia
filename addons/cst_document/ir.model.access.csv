@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_document,cst.document,model_cst_document,cst_core.group_cst_user,1,1,1,0
+access_cst_document_version,cst.document.version,model_cst_document_version,cst_core.group_cst_user,1,1,1,0
+access_document_category,cst.document.category,model_cst_document_category,cst_core.group_cst_user,1,0,0,0
+access_document_category_admin,cst.document.category admin,model_cst_document_category,cst_core.group_cst_admin,1,1,1,0
+access_document_distribution,cst.document.distribution,model_cst_document_distribution,cst_core.group_cst_user,1,0,0,0
+access_document_distribution_review,cst.document.distribution review,model_cst_document_distribution,cst_evidence.group_reviewer,1,0,1,0

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_control,Custodia control,model_cst_control,cst_core.group_cst_user,1,1,1,0
+access_control_test,Custodia control.test,model_cst_control_test,cst_core.group_cst_user,1,1,1,0

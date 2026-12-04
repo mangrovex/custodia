@@ -1,0 +1,21 @@
+<odoo>
+<record id="party_list" model="ir.ui.view"><field name="name">cst.third.party.list</field><field name="model">cst.third.party</field><field name="arch" type="xml"><list><field name="partner_id"/><field name="role"/><field name="company_id"/><field name="owner_id"/><field name="qualification" widget="badge"/><field name="next_review_date"/></list></field></record>
+<record id="party_search" model="ir.ui.view"><field name="name">cst.third.party.search</field><field name="model">cst.third.party</field><field name="arch" type="xml"><search><field name="partner_id"/><filter name="due" string="Reviews due" domain="[('next_review_date','!=',False),('next_review_date','&lt;=',context_today().strftime('%Y-%m-%d'))]"/></search></field></record>
+<record id="party_form" model="ir.ui.view"><field name="name">cst.third.party.form</field><field name="model">cst.third.party</field><field name="arch" type="xml"><form><sheet><group><field name="partner_id" readonly="id"/><field name="company_id" readonly="id"/><field name="role"/><field name="owner_id"/><field name="qualification"/><field name="current_review_id"/><field name="next_review_date"/><field name="risk_ids" widget="many2many_tags"/></group><field name="review_ids" readonly="1"><list><field name="number"/><field name="criticality"/><field name="state"/><field name="reviewer_id"/><field name="next_review_date"/></list></field></sheet></form></field></record>
+<record id="review_list" model="ir.ui.view"><field name="name">cst.third.party.review.list</field><field name="model">cst.third.party.review</field><field name="arch" type="xml"><list><field name="third_party_id"/><field name="number"/><field name="criticality"/><field name="state"/><field name="reviewer_id"/><field name="next_review_date"/></list></field></record>
+<record id="review_form" model="ir.ui.view"><field name="name">cst.third.party.review.form</field><field name="model">cst.third.party.review</field><field name="arch" type="xml"><form><header>
+<button name="action_submit" type="object" string="Submit" invisible="state != 'draft'"/>
+<button name="action_approve" type="object" string="Approve" invisible="state != 'review'" groups="cst_third_party.group_reviewer"/>
+<button name="action_restrict" type="object" string="Restrict" invisible="state != 'review'" groups="cst_third_party.group_reviewer"/>
+<button name="action_return" type="object" string="Return" invisible="state != 'review'" groups="cst_third_party.group_reviewer"/>
+<field name="state" widget="statusbar"/></header><sheet>
+<group><field name="third_party_id" readonly="id"/><field name="number"/><field name="submitted_by_id"/><field name="reviewer_id"/><field name="decision_at"/></group>
+<group readonly="state != 'draft'"><group string="Checks"><field name="criticality"/><field name="legal_verified"/><field name="beneficial_owner_verified"/><field name="screening_completed"/><field name="screening_reference"/><field name="screening_date"/></group>
+<group string="Supporting evidence"><field name="security_certification"/><field name="certification_reference" invisible="security_certification == 'none'"/><field name="security_agreement"/><field name="evidence_version_id"/><field name="next_review_date"/></group>
+<group string="Alerts"><field name="red_flag"/><field name="red_flag_note"/><field name="decision_note"/></group></group></sheet></form></field></record>
+<record id="action_party" model="ir.actions.act_window"><field name="name">Third Parties</field><field name="res_model">cst.third.party</field><field name="view_mode">list,form</field></record>
+<record id="action_review" model="ir.actions.act_window"><field name="name">Due Diligence Reviews</field><field name="res_model">cst.third.party.review</field><field name="view_mode">list,form</field></record>
+<menuitem id="menu_root" name="Custodia Third Parties" groups="cst_third_party.group_analyst"/>
+<menuitem id="menu_party" name="Third Parties" parent="menu_root" action="action_party"/>
+<menuitem id="menu_review" name="Due Diligence Reviews" parent="menu_root" action="action_review"/>
+</odoo>

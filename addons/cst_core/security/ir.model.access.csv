@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_facility_user,cst_facility user,model_cst_facility,cst_core.group_cst_user,1,0,0,0
+access_cst_facility_admin,cst_facility admin,model_cst_facility,cst_core.group_cst_admin,1,1,1,0
+access_cst_process_user,cst_process user,model_cst_process,cst_core.group_cst_user,1,0,0,0
+access_cst_process_admin,cst_process admin,model_cst_process,cst_core.group_cst_admin,1,1,1,0

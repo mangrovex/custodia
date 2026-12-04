@@ -1,0 +1,1 @@
+{'name': 'Custodia Evidence', 'version': '19.0.1.13.0', 'license': 'GPL-3', 'depends': ["cst_integrity","cst_audittrail","cst_standard"], 'data': ['security.xml', 'ir.model.access.csv', 'views.xml'], 'installable': True, 'application': False, 'category': 'Hidden', 'author': 'Manexware S.A.'}

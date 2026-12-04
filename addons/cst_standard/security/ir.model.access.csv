@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_standard_user,cst_standard user,model_cst_standard,cst_core.group_cst_user,1,0,0,0
+access_cst_standard_admin,cst_standard admin,model_cst_standard,cst_core.group_cst_admin,1,1,1,0
+access_cst_standard_version_user,cst_standard_version user,model_cst_standard_version,cst_core.group_cst_user,1,0,0,0
+access_cst_standard_version_admin,cst_standard_version admin,model_cst_standard_version,cst_core.group_cst_admin,1,1,1,0
+access_cst_requirement_user,cst_requirement user,model_cst_requirement,cst_core.group_cst_user,1,0,0,0
+access_cst_requirement_admin,cst_requirement admin,model_cst_requirement,cst_core.group_cst_admin,1,1,1,0
+access_cst_applicability_user,cst_applicability user,model_cst_applicability,cst_core.group_cst_user,1,0,0,0
+access_cst_applicability_admin,cst_applicability admin,model_cst_applicability,cst_core.group_cst_admin,1,1,1,0

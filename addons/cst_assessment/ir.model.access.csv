@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_program,Custodia program,model_cst_assessment_program,cst_core.group_cst_user,1,1,1,0
+access_assessment,Custodia assessment,model_cst_assessment,cst_core.group_cst_user,1,1,1,0
+access_finding,Custodia finding,model_cst_assessment_finding,cst_core.group_cst_user,1,1,1,0

@@ -1,0 +1,6 @@
+<odoo>
+<record id="group_assessment_reviewer" model="res.groups"><field name="name">Custodia Assessment Reviewer</field><field name="implied_ids" eval="[(4, ref('cst_core.group_cst_user'))]"/></record>
+<record id="rule_program" model="ir.rule"><field name="name">program company scope</field><field name="model_id" ref="model_cst_assessment_program"/><field name="domain_force">[('company_id','in',company_ids)]</field></record>
+<record id="rule_assessment" model="ir.rule"><field name="name">assessment company scope</field><field name="model_id" ref="model_cst_assessment"/><field name="domain_force">[('company_id','in',company_ids)]</field></record>
+<record id="rule_finding" model="ir.rule"><field name="name">finding company scope</field><field name="model_id" ref="model_cst_assessment_finding"/><field name="domain_force">[('company_id','in',company_ids)]</field></record>
+</odoo>

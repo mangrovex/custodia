@@ -1,0 +1,18 @@
+<odoo>
+<record id="audit_list" model="ir.ui.view"><field name="name">cst.internal.audit.list</field><field name="model">cst.internal.audit</field><field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="company_id"/><field name="lead_id"/><field name="planned_start"/><field name="planned_end"/><field name="sample_count"/><field name="evaluated_count"/><field name="open_findings"/><field name="state" widget="badge"/></list></field></record>
+<record id="audit_search" model="ir.ui.view"><field name="name">cst.internal.audit.search</field><field name="model">cst.internal.audit</field><field name="arch" type="xml"><search><field name="name"/><field name="code"/><field name="lead_id"/><filter name="followup" string="Follow-up" domain="[('state','=','issued')]"/><filter name="overdue" string="Overdue plan" domain="[('state','in',('planned','fieldwork','review')),('planned_end','&lt;',context_today().strftime('%Y-%m-%d'))]"/></search></field></record>
+<record id="audit_form" model="ir.ui.view"><field name="name">cst.internal.audit.form</field><field name="model">cst.internal.audit</field><field name="arch" type="xml"><form>
+<header><button name="action_start" type="object" string="Start fieldwork" invisible="state != 'planned'"/><button name="action_submit" type="object" string="Submit report" invisible="state != 'fieldwork'"/>
+<button name="action_issue" type="object" string="Issue report" invisible="state != 'review'" groups="cst_internal_audit.group_reviewer"/>
+<button name="action_return" type="object" string="Return to fieldwork" invisible="state != 'review'" groups="cst_internal_audit.group_reviewer"/>
+<button name="action_close" type="object" string="Close follow-up" invisible="state != 'issued'" groups="cst_internal_audit.group_reviewer"/>
+<field name="state" widget="statusbar"/></header>
+<sheet><group><group><field name="code" readonly="state != 'planned'"/><field name="name" readonly="state != 'planned'"/><field name="company_id" readonly="id"/><field name="program_id" readonly="id"/><field name="lead_id" readonly="state != 'planned'"/><field name="team_ids" widget="many2many_tags" readonly="state != 'planned'"/><field name="auditee_id" readonly="state != 'planned'"/></group>
+<group><field name="planned_start" readonly="state != 'planned'"/><field name="planned_end" readonly="state != 'planned'"/><field name="sample_count"/><field name="evaluated_count"/><field name="open_findings"/></group></group>
+<notebook><page string="Plan and sample"><group><field name="objective" readonly="state != 'planned'"/><field name="sampling_method" readonly="state != 'planned'"/></group>
+<field name="line_ids" readonly="state != 'planned'"><list editable="bottom"><field name="assessment_id"/><field name="sample_note"/><field name="assessment_state"/></list></field></page>
+<page string="Report and follow-up"><group><field name="conclusion" readonly="state not in ('planned','fieldwork')"/><field name="submitted_by_id"/><field name="issued_by_id"/><field name="issued_at"/><field name="closed_at"/><field name="report_text"/></group></page></notebook>
+</sheet></form></field></record>
+<record id="action_internal_audit" model="ir.actions.act_window"><field name="name">Internal Audits</field><field name="res_model">cst.internal.audit</field><field name="view_mode">list,form</field></record>
+<menuitem id="menu_internal_audit" name="Custodia Internal Audits" action="action_internal_audit" groups="cst_internal_audit.group_auditor"/>
+</odoo>

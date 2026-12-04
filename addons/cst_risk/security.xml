@@ -1,0 +1,4 @@
+<odoo>
+<record id="group_risk_reviewer" model="res.groups"><field name="name">Custodia Risk and Control Reviewer</field><field name="implied_ids" eval="[(4, ref('cst_core.group_cst_user'))]"/></record>
+<record id="rule_risk" model="ir.rule"><field name="name">Custodia risk company</field><field name="model_id" ref="model_cst_risk"/><field name="domain_force">[('company_id','in',company_ids)]</field></record>
+</odoo>

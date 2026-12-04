@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_integrity_check_user,cst_integrity_check user,model_cst_integrity_check,cst_core.group_cst_user,1,0,0,0
+access_cst_integrity_check_admin,cst_integrity_check admin,model_cst_integrity_check,cst_core.group_cst_admin,1,1,1,0

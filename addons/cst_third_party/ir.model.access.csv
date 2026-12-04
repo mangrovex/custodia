@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_party,Third party,model_cst_third_party,group_analyst,1,1,1,0
+access_review,Third party review,model_cst_third_party_review,group_analyst,1,1,1,0

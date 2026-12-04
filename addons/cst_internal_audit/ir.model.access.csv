@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_audit,Internal audit,model_cst_internal_audit,group_auditor,1,1,1,0
+access_sample,Internal audit sample,model_cst_internal_audit_line,group_auditor,1,1,1,1

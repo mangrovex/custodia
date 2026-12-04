@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_dashboard,Management dashboard,model_cst_management_dashboard,cst_core.group_cst_user,1,1,1,1
+access_review,Management review,model_cst_management_review,group_manager,1,1,1,0
+access_decision,Management decision,model_cst_management_decision,group_manager,1,1,1,1

@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cst_context_user,cst_context user,model_cst_context,cst_core.group_cst_user,1,0,0,0
+access_cst_context_admin,cst_context admin,model_cst_context,cst_core.group_cst_admin,1,1,1,0
+access_cst_context_factor_user,cst_context_factor user,model_cst_context_factor,cst_core.group_cst_user,1,0,0,0
+access_cst_context_factor_admin,cst_context_factor admin,model_cst_context_factor,cst_core.group_cst_admin,1,1,1,0
+access_cst_stakeholder_user,cst_stakeholder user,model_cst_stakeholder,cst_core.group_cst_user,1,0,0,0
+access_cst_stakeholder_admin,cst_stakeholder admin,model_cst_stakeholder,cst_core.group_cst_admin,1,1,1,0
+access_cst_policy_user,cst_policy user,model_cst_policy,cst_core.group_cst_user,1,0,0,0
+access_cst_policy_admin,cst_policy admin,model_cst_policy,cst_core.group_cst_admin,1,1,1,0
+access_cst_policy_version_user,cst_policy_version user,model_cst_policy_version,cst_core.group_cst_user,1,0,0,0
+access_cst_policy_version_admin,cst_policy_version admin,model_cst_policy_version,cst_core.group_cst_admin,1,1,1,0
+access_cst_objective_user,cst_objective user,model_cst_objective,cst_core.group_cst_user,1,0,0,0
+access_cst_objective_admin,cst_objective admin,model_cst_objective,cst_core.group_cst_admin,1,1,1,0
