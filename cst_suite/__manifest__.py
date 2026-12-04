@@ -1,9 +1,9 @@
 {
     'name': 'Custodia Core Suite',
-    'version': '19.0.1.15.0',
+    'version': '19.0.1.20.0',
     'author': 'mangrovex',
     'website': 'https://mangrovex.github.io/',
-    'support': 'manuel.vega@manexware.com',
+    'support': 'manuel.vega.ulloa@gmail.com',
     'license': 'GPL-3',
     'price': 199.0,
     'currency': 'USD',

@@ -1,8 +1,9 @@
 {
     'name': 'Custodia Essentials',
-    'version': '19.0.1.17.0',
+    'version': '19.0.1.20.0',
     'author': 'mangrovex',
     'website': 'https://mangrovex.github.io/',
+    'support': 'manuel.vega.ulloa@gmail.com',
     'license': 'LGPL-3',
     'price': 0.0,
     'currency': 'USD',

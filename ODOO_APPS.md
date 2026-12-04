@@ -1,4 +1,4 @@
-# Custodia 19.0.1.15.0 para Odoo Apps
+# Custodia 19.0.1.20.0 para Odoo Apps
 
 La rama de distribución contiene los diecinueve addons con sus identificadores técnicos. Cada addon se encuentra en su propio directorio en la raíz del repositorio, como exige el formulario de registro de Odoo Apps.
 
@@ -26,7 +26,7 @@ Se utilizó Odoo Community 19.0-20261203 y PostgreSQL 17.12 en contenedores aisl
 | Custodia Freight | USD 99 adicionales, pago único |
 | Ambos para un comprador nuevo | USD 298 de precio acumulado antes de impuestos, si la tienda aplica la suma de la dependencia |
 
-La moneda es USD. El sitio del editor es https://mangrovex.github.io/. El correo de soporte configurado en ambas fichas es manuel.vega@manexware.com.
+La moneda es USD. El sitio del editor es https://mangrovex.github.io/. El correo de soporte configurado en Essentials, Core Suite y Freight es manuel.vega.ulloa@gmail.com.
 
 Los manifiestos conservan sus licencias, incluyen los precios aprobados y declaran `mangrovex` como autor editorial.
 
