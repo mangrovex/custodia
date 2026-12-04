@@ -1,6 +1,6 @@
 # Custodia 19.0.1.14.0 para Odoo Apps
 
-El paquete conserva los dieciocho addons anteriores y añade un instalador del núcleo. Los módulos funcionales mantienen sus identificadores técnicos. Sus manifests se alinearon a la versión de entrega. El repositorio debe contener todos los módulos de la carpeta `addons` para que el escáner de la tienda resuelva las dependencias.
+La rama de distribución contiene los diecinueve addons con sus identificadores técnicos. Cada addon se encuentra en su propio directorio en la raíz del repositorio, como exige el formulario de registro de Odoo Apps.
 
 | Ficha | Addon | Alcance |
 |---|---|---|
@@ -11,7 +11,7 @@ Ambas fichas incluyen descripción HTML en inglés, icono, portada original, doc
 
 ## Instalación local
 
-Agregar la carpeta `addons` al `addons_path` del servidor. En una base nueva, instalar Custodia Core Suite para el núcleo o Custodia Freight para instalar el conjunto completo. En una base que ya tiene Core Suite se puede añadir la vertical después. Configurar los roles y compañías antes de cargar datos reales.
+Agregar la raíz de esta rama al `addons_path` del servidor. En una base nueva, instalar Custodia Core Suite para el núcleo o Custodia Freight para instalar el conjunto completo. En una base que ya tiene Core Suite se puede añadir la vertical después. Configurar los roles y compañías antes de cargar datos reales.
 
 ## Validación de la entrega
 
