@@ -1,6 +1,6 @@
 {
     'name': 'Custodia Core Suite',
-    'version': '19.0.1.20.0',
+    'version': '19.0.1.22.0',
     'author': 'mangrovex',
     'website': 'https://mangrovex.github.io/',
     'support': 'manuel.vega.ulloa@gmail.com',
